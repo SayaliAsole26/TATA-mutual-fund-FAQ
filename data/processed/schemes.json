@@ -4,59 +4,59 @@
     "tata-small-cap-fund-direct-growth": {
       "scheme_name": "Tata Small Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-small-cap-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:02.425522+00:00",
+      "last_ingested_at": "2026-12-10T20:00:33.604406+00:00",
       "expense_ratio": "0.53%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY Smallcap 250 Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹42.64.",
-      "aum": "₹11,827.42 Cr"
+      "nav": "₹42.51.",
+      "aum": "₹12,661.32 Cr"
     },
     "tata-digital-india-fund-direct-growth": {
       "scheme_name": "Tata Digital India Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-digital-india-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:02.997180+00:00",
-      "expense_ratio": "0.71%",
+      "last_ingested_at": "2026-12-10T20:00:34.909136+00:00",
+      "expense_ratio": "0.70%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY IT Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹52.98.",
-      "aum": "₹9,985.39 Cr"
+      "nav": "₹52.25.",
+      "aum": "₹10,313.86 Cr"
     },
     "tata-silver-etf-fof-direct-growth": {
       "scheme_name": "Tata Silver ETF FoF Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-silver-etf-fof-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:03.467684+00:00",
+      "last_ingested_at": "2026-12-10T20:00:36.006663+00:00",
       "expense_ratio": "0.22%",
       "min_sip": "₹150",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "Domestic Price of Silver",
       "riskometer": "Very High Risk",
-      "nav": "₹20.43.",
-      "aum": "₹888.59 Cr"
+      "nav": "₹20.44.",
+      "aum": "₹765.19 Cr"
     },
     "tata-ethical-fund-direct-growth": {
       "scheme_name": "Tata Ethical Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-ethical-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:04.657223+00:00",
-      "expense_ratio": "0.81%",
+      "last_ingested_at": "2026-12-10T20:00:36.919914+00:00",
+      "expense_ratio": "0.80%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY 500 Shariah Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹435.97.",
-      "aum": "₹3,706.08 Cr"
+      "nav": "₹432.12.",
+      "aum": "₹3,917.07 Cr"
     },
     "tata-arbitrage-fund-direct-growth": {
       "scheme_name": "Tata Arbitrage Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-arbitrage-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:06.079737+00:00",
+      "last_ingested_at": "2026-12-10T20:00:38.042132+00:00",
       "expense_ratio": "1.52%",
       "min_sip": "₹150",
       "min_lumpsum": "₹5,000",
@@ -64,65 +64,65 @@
       "benchmark": "NIFTY 50 Arbitrage Total Return Index",
       "riskometer": "Low Risk",
       "nav": "₹16.56.",
-      "aum": "₹24,640.68 Cr"
+      "aum": "₹25,329.80 Cr"
     },
     "tata-nifty-capital-markets-index-fund-direct-growth": {
       "scheme_name": "Tata Nifty Capital Markets Index Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-nifty-capital-markets-index-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:06.499120+00:00",
+      "last_ingested_at": "2026-12-10T20:00:38.539265+00:00",
       "expense_ratio": "0.58%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "Nifty Capital Markets Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹16.73.",
-      "aum": "₹1,007.70 Cr"
+      "nav": "₹16.60.",
+      "aum": "₹1,268.89 Cr"
     },
     "tata-resources-energy-fund-direct-growth": {
       "scheme_name": "Tata Resources & Energy Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-resources-energy-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:06.962596+00:00",
+      "last_ingested_at": "2026-12-10T20:00:39.242988+00:00",
       "expense_ratio": "0.88%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY Commodities Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹56.26.",
-      "aum": "₹1,326.02 Cr"
+      "nav": "₹55.87.",
+      "aum": "₹1,391.06 Cr"
     },
     "tata-elss-fund-direct-growth": {
       "scheme_name": "Tata ELSS Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-elss-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:07.805201+00:00",
+      "last_ingested_at": "2026-12-10T20:00:40.364883+00:00",
       "expense_ratio": "0.87%",
       "min_sip": "₹500",
       "min_lumpsum": "₹500",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY 500 Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹56.22.",
-      "aum": "₹4,302.45 Cr",
+      "nav": "₹55.71.",
+      "aum": "₹4,753.10 Cr",
       "elss_lock_in": "3Y Lock-in"
     },
     "tata-multicap-fund-direct-growth": {
       "scheme_name": "Tata Multicap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-multicap-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:08.259665+00:00",
+      "last_ingested_at": "2026-12-10T20:00:41.060298+00:00",
       "expense_ratio": "0.85%",
       "min_sip": "₹150",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "Nifty 500 Multicap 50:25:25 Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹16.61.",
-      "aum": "₹3,358.00 Cr"
+      "nav": "₹16.47.",
+      "aum": "₹3,661.11 Cr"
     },
     "tata-ultra-short-term-fund-direct-growth": {
       "scheme_name": "Tata Ultra Short Term Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-ultra-short-term-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:09.176780+00:00",
+      "last_ingested_at": "2026-12-10T20:00:41.691282+00:00",
       "expense_ratio": "0.33%",
       "min_sip": "₹500",
       "min_lumpsum": "₹5,000",
@@ -135,67 +135,67 @@
     "tata-mid-cap-direct-plan-growth": {
       "scheme_name": "Tata Mid Cap Direct Plan Growth",
       "source_url": "https://groww.in/mutual-funds/tata-mid-cap-direct-plan-growth",
-      "last_ingested_at": "2026-12-09T18:14:09.826762+00:00",
+      "last_ingested_at": "2026-12-10T20:00:42.405485+00:00",
       "expense_ratio": "0.79%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY Midcap 150 Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹545.31.",
-      "aum": "₹5,712.63 Cr"
+      "nav": "₹540.97.",
+      "aum": "₹6,334.78 Cr"
     },
     "tata-flexi-cap-fund-direct-growth": {
       "scheme_name": "Tata Flexi Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-flexi-cap-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:10.614884+00:00",
+      "last_ingested_at": "2026-12-10T20:00:43.411332+00:00",
       "expense_ratio": "0.88%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY 500 Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹27.41.",
-      "aum": "₹3,408.69 Cr"
+      "nav": "₹27.20.",
+      "aum": "₹3,753.39 Cr"
     },
     "tata-large-cap-fund-direct-growth": {
       "scheme_name": "Tata Large Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-large-cap-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:11.303473+00:00",
-      "expense_ratio": "1.17%",
+      "last_ingested_at": "2026-12-10T20:00:44.181371+00:00",
+      "expense_ratio": "1.16%",
       "min_sip": "₹100",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "NIFTY 100 Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹626.46.",
-      "aum": "₹2,585.82 Cr"
+      "nav": "₹621.66.",
+      "aum": "₹2,888.72 Cr"
     },
     "tata-floater-fund-direct-growth": {
       "scheme_name": "Tata Floater Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/tata-floater-fund-direct-growth",
-      "last_ingested_at": "2026-12-09T18:14:12.185975+00:00",
+      "last_ingested_at": "2026-12-10T20:00:45.241997+00:00",
       "expense_ratio": "0.27%",
       "min_sip": "₹500",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "CRISIL Low Duration Debt A-I Index",
       "riskometer": "Moderate Risk",
-      "nav": "₹4,412.82.",
+      "nav": "₹4,412.94.",
       "aum": "₹2,583.78 Cr"
     },
     "tata-bse-sensex-index-direct": {
       "scheme_name": "Tata BSE Sensex Index Direct",
       "source_url": "https://groww.in/mutual-funds/tata-bse-sensex-index-direct",
-      "last_ingested_at": "2026-12-09T18:14:12.987060+00:00",
+      "last_ingested_at": "2026-12-10T20:00:46.392109+00:00",
       "expense_ratio": "0.33%",
       "min_sip": "₹150",
       "min_lumpsum": "₹5,000",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "benchmark": "BSE Sensex Total Return Index",
       "riskometer": "Very High Risk",
-      "nav": "₹226.46.",
-      "aum": "₹374.55 Cr"
+      "nav": "₹224.65.",
+      "aum": "₹429.84 Cr"
     }
   }
 }
